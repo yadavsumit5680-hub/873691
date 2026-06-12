@@ -1,0 +1,18 @@
+{
+  "name": "QueueLess",
+  "short_name": "QueueLess",
+  "description": "Skip the Queue, Shop Smarter — Self-checkout PWA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F9FAFB",
+  "theme_color": "#22C55E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
